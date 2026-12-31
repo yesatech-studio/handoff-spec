@@ -1,0 +1,31 @@
+{
+  "name": "handoff-spec",
+  "version": "0.1.0",
+  "description": "Open specification and zero-dependency validator for compressed AI-to-AI handoff.md files.",
+  "type": "module",
+  "bin": {
+    "handoff-check": "./cli/validate.mjs"
+  },
+  "scripts": {
+    "test": "node ./cli/validate.mjs ./examples/sample-handoff.md --baseline-tokens 4200"
+  },
+  "license": "MIT",
+  "author": "YesaTech Studio",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yesatech-studio/handoff-spec.git"
+  },
+  "keywords": [
+    "ai-agents",
+    "context-engineering",
+    "handoff",
+    "tokens",
+    "claude-code",
+    "codex",
+    "gemini",
+    "spec"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
+}
